@@ -18,6 +18,14 @@ Hemocentros locais sofrem com baixa divulgação de estoques críticos por tipo 
   - `@capacitor/geolocation`
   - `@capacitor/local-notifications`
 
+
+## Protótipo das Telas
+
+![Tela 01 - Login](images/image.png)
+![Tela 02 - Pedidos Urgentes](images/tela2.png)
+![Tela 03 - Criar Alerta](images/tela3.png)
+
+
 ## 4. Modelagem do Banco de Dados (Supabase)
 ```sql
 create table campanhas_sangue (
@@ -30,8 +38,3 @@ create table campanhas_sangue (
   longitude float8
 );
 
-## Protótipo das Telas
-
-![Tela 01 - Login](images/image.png)
-![Tela 02 - Pedidos Urgentes](images/tela2.png)
-![Tela 03 - Criar Alerta](images/tela3.png)
